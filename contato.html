@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contato - Gourmet</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="header">
+      <nav class="navbar">
+        <div class="logo">
+          <img
+            src="images/logo.png"
+            alt="Bolsa Futuro Digital - PB"
+            class="logo-img"
+          />
+        </div>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cardapio.html">Cardápio</a></li>
+          <li><a href="contato.html" class="active">Contato</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Contato -->
+    <section class="contato">
+      <h2>Nossos contatos</h2>
+      <p>Telefone: (83) 99649-4211</p>
+      <p>Endereço: Av. Pref. Agostinho - 3032</p>
+      <h2>Entre em Contato por Email</h2>
+      <form class="contato-form" onsubmit="enviarFormulario(event)">
+        <input type="text" placeholder="Seu nome" required />
+        <input type="email" placeholder="Seu email" required />
+        <textarea placeholder="Sua mensagem" rows="5" required></textarea>
+        <button type="submit">Enviar Mensagem</button>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; 2025 - FoodPanda</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
